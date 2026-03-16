@@ -1,0 +1,138 @@
+️ REST Countries API
+
+Rota:
+https://restcountries.com/v3.1/name/brazil
+
+JSON 1
+
+{
+  "name": {
+    "common": "Brazil",
+    "official": "Federative Republic of Brazil"
+  },
+  "capital": ["Brasília"],
+  "region": "Americas",
+  "population": 212559417
+}
+
+JSON 2
+
+{
+  "name": {
+    "common": "Canada",
+    "official": "Canada"
+  },
+  "capital": ["Ottawa"],
+  "region": "Americas",
+  "population": 38005238
+}
+️OpenWeatherMap API
+
+Rota:
+https://api.openweathermap.org/data/2.5/weather?q=London&appid=API_KEY
+
+JSON 1
+
+{
+  "weather": [
+    {
+      "main": "Clouds",
+      "description": "overcast clouds"
+    }
+  ],
+  "main": {
+    "temp": 289.5,
+    "humidity": 82
+  },
+  "name": "London"
+}
+
+JSON 2
+
+{
+  "weather": [
+    {
+      "main": "Rain",
+      "description": "light rain"
+    }
+  ],
+  "main": {
+    "temp": 285.3,
+    "humidity": 90
+  },
+  "name": "London"
+}
+️PokéAPI
+
+Rota:
+https://pokeapi.co/api/v2/pokemon/pikachu
+
+JSON 1
+
+{
+  "name": "pikachu",
+  "height": 4,
+  "weight": 60,
+  "types": [
+    {
+      "type": {
+        "name": "electric"
+      }
+    }
+  ]
+}
+
+JSON 2
+
+{
+  "name": "bulbasaur",
+  "height": 7,
+  "weight": 69,
+  "types": [
+    {
+      "type": {
+        "name": "grass"
+      }
+    }
+  ]
+}
+️⃣ Dog CEO API
+
+Rota:
+https://dog.ceo/api/breeds/image/random
+
+JSON 1
+
+{
+  "message": "https://images.dog.ceo/breeds/hound-afghan/n02088094_1003.jpg",
+  "status": "success"
+}
+
+JSON 2
+
+{
+  "message": "https://images.dog.ceo/breeds/labrador/n02099712_5643.jpg",
+  "status": "success"
+}
+️⃣ JSONPlaceholder
+
+Rota:
+https://jsonplaceholder.typicode.com/posts
+
+JSON 1
+
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat",
+  "body": "quia et suscipit suscipit recusandae"
+}
+
+JSON 2
+
+{
+  "userId": 1,
+  "id": 2,
+  "title": "qui est esse",
+  "body": "est rerum tempore vitae sequi"
+}
